@@ -21,6 +21,10 @@ const SAME_AS = [
   SOCIAL_LINKS.instagram,
   SOCIAL_LINKS.youtube,
   SOCIAL_LINKS.x,
+  SOCIAL_LINKS.tiktok,
+  SOCIAL_LINKS.yelp,
+  SOCIAL_LINKS.pinterest,
+  SOCIAL_LINKS.nextdoor,
   SOCIAL_LINKS.linkedin,
   SOCIAL_LINKS.google,
 ].filter(Boolean);

@@ -111,6 +111,12 @@ export function buildLlmsTxt(): string {
   if (SOCIAL_LINKS.facebook) L.push(`- [Facebook](${SOCIAL_LINKS.facebook})`);
   if (SOCIAL_LINKS.instagram) L.push(`- [Instagram](${SOCIAL_LINKS.instagram})`);
   if (SOCIAL_LINKS.youtube) L.push(`- [YouTube](${SOCIAL_LINKS.youtube})`);
+  if (SOCIAL_LINKS.x) L.push(`- [X](${SOCIAL_LINKS.x})`);
+  if (SOCIAL_LINKS.tiktok) L.push(`- [TikTok](${SOCIAL_LINKS.tiktok})`);
+  if (SOCIAL_LINKS.yelp) L.push(`- [Yelp](${SOCIAL_LINKS.yelp})`);
+  if (SOCIAL_LINKS.pinterest) L.push(`- [Pinterest](${SOCIAL_LINKS.pinterest})`);
+  if (SOCIAL_LINKS.nextdoor) L.push(`- [Nextdoor](${SOCIAL_LINKS.nextdoor})`);
+  if (SOCIAL_LINKS.linkedin) L.push(`- [LinkedIn](${SOCIAL_LINKS.linkedin})`);
   L.push("");
   L.push("## Full descriptions", "", `- [llms-full.txt](${url("/llms-full.txt")}): the 29 services in Spanish and English with their FAQ, the promotions and the blog guides`, "");
   L.push(`Last updated: ${lastUpdated()}`, "");
