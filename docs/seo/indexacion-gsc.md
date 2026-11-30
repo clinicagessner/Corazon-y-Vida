@@ -59,6 +59,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 71 — cambios del 2026-11-30 (redes: X, TikTok y Yelp en el pie)  📨 ENVIADA 30/11/2026
 
+- [ ] https://www.clinicahispanacorazonyvida.com/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
+- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
 - [ ] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-11-30
 - [ ] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-11-30
 - [ ] https://www.clinicahispanacorazonyvida.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-11-21
@@ -67,8 +69,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-21
+
+## Tanda 73 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-30
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-30
 
 ## Tanda 72
 
