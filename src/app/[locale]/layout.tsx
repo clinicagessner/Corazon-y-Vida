@@ -107,6 +107,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // verification: {
     //   google: ["<token-1>", "<token-2>"],
     // },
+    // Verificación del sitio en Pinterest (cuenta clinicahispanacorazonyvida, 2026-11-30). No quitar.
+    verification: {
+      other: { "p:domain_verify": "922d420c73b3411f39da8a90eb28ae97" },
+    },
   };
 }
 

@@ -45,6 +45,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   x: "https://x.com/CHCorazonyVida",
   tiktok: "https://www.tiktok.com/@clinicacorazonyvida",
   yelp: "https://www.yelp.com/biz/clinica-hispana-corazon-y-vida-pasadena",
+  pinterest: "https://www.pinterest.com/clinicahispanacorazonyvida/",
   // PENDIENTE google: URL de reseñas de Google cuando exista
 };
 
