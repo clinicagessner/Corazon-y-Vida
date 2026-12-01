@@ -6,7 +6,7 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-30; URL Inspection API, datos de hoy 2026-11-30):** 67 de 100 URLs del sitemap indexadas · 33 sin indexar (20 descubierta sin indexar · 11 desconocida · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-01; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 67 de 102 URLs del sitemap indexadas · 35 sin indexar (20 descubierta sin indexar · 11 desconocida · 2 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 5 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
@@ -57,7 +57,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-11-21
 
-## Tanda 71 — cambios del 2026-11-30 (redes: X, TikTok y Yelp en el pie)  📨 ENVIADA 30/11/2026
+## Tanda 71 — cambios del 2026-11-30 (redes: X, TikTok y Yelp en el pie)  📨 ENVIADA 01/12/2026
 
 - [ ] https://www.clinicahispanacorazonyvida.com/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
 - [ ] https://www.clinicahispanacorazonyvida.com/en/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
@@ -75,7 +75,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-30
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-30
 
-## Tanda 72
+## Tanda 74
 
 - [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-11-16 · 7 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
