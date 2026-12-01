@@ -41,7 +41,7 @@ export const CONTACT_INFO: ContactInfo = {
 export const SOCIAL_LINKS: SocialLinks = {
   facebook: "https://www.facebook.com/clinicahispanacorazonyvida",
   instagram: "https://www.instagram.com/clinicahispanacorazonyvida/",
-  youtube: "https://www.youtube.com/channel/UCVpMW6qontrt28zwWGw_vAw",
+  youtube: "https://www.youtube.com/@clinicahispanacorazonyvida",
   x: "https://x.com/CHCorazonyVida",
   tiktok: "https://www.tiktok.com/@clinicacorazonyvida",
   yelp: "https://www.yelp.com/biz/clinica-hispana-corazon-y-vida-pasadena",
