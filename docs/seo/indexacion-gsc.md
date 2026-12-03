@@ -57,18 +57,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-11-21
 
-## Tanda 71 — cambios del 2026-11-30 (redes: X, TikTok y Yelp en el pie)  📨 ENVIADA 03/12/2026
+## Tanda 71 — cambios del 2026-11-30 (redes: X, TikTok y Yelp en el pie)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
-- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
-- [ ] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-11-30
-- [ ] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-11-30
-- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-11-30
+- [x] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-11-30
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21
 
 ## Tanda 73 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)
 
