@@ -6,28 +6,28 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 67 de 102 URLs del sitemap indexadas · 35 sin indexar (20 descubierta sin indexar · 11 desconocida · 2 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-04; URL Inspection API, datos ANTIGUOS del 2026-11-30: antiguos (2026-11-30): --sin-fetch):** 67 de 102 URLs del sitemap indexadas · 35 sin indexar (20 descubierta sin indexar · 11 desconocida · 2 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 5 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
+10 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
 <!-- /tandas:auto -->
 
-## Tanda 61 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)
+## Tanda 61 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 04/12/2026
 
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-fisico-escolar  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-heces  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/examenes-sangre  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/extraccion-implantes  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/farmacia  — cambiada 2026-11-21
-
-## Tanda 62 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)
-
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/ginecologia  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/infecciones-urinarias  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-embarazo  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-strep  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/salud-hombre  — cambiada 2026-11-21
+
+## Tanda 62 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)
+
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/sueros-vitaminados  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-11-21
@@ -56,19 +56,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/services/sueros-vitaminados  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-11-21
-
-## Tanda 71 — cambios del 2026-11-30 (redes: X, TikTok y Yelp en el pie)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
-
-- [x] https://www.clinicahispanacorazonyvida.com/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
-- [x] https://www.clinicahispanacorazonyvida.com/en/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
-- [x] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-11-30
-- [x] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-11-30
-- [x] https://www.clinicahispanacorazonyvida.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacorazonyvida.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21
 
 ## Tanda 73 — cambios del 2026-11-30 (devueltas de la tanda de hoy por el post del blog semanal)
 
@@ -460,3 +447,16 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 - [x] https://www.clinicahispanacorazonyvida.com/en/blog/infeccion-urinaria-embarazo-no-esperar-pasadena  — cambiada 2026-11-21
 - [x] https://www.clinicahispanacorazonyvida.com/en/blog/laboratorio-clinico-houston-analisis-sangre  — cambiada 2026-11-21
 - [x] https://www.clinicahispanacorazonyvida.com/en/blog/nino-fiebre-tos-escuela-cuando-volver-pasadena  — cambiada 2026-11-21
+
+## Tanda 71 — cambios del 2026-11-30 (redes: X, TikTok y Yelp en el pie)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
+
+- [x] https://www.clinicahispanacorazonyvida.com/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/diabetes-presion-alta-juntas-control  — cambiada 2026-11-30 (post del blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-11-30
+- [x] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-11-30
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/salud-mujer-houston-servicios-ginecologia  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/condiciones-cronicas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21
