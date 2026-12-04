@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 10 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-05).
 <!-- /tandas:auto -->
 
-## Tanda 61 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 04/12/2026
+## Tanda 61 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 04/12/2026  ✅ PEDIDA 04/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-fisico-escolar  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-heces  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examenes-sangre  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/extraccion-implantes  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/farmacia  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/ginecologia  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/infecciones-urinarias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-embarazo  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-strep  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/salud-hombre  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-fisico-escolar  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-heces  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examenes-sangre  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/extraccion-implantes  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/farmacia  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/ginecologia  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/infecciones-urinarias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/prueba-embarazo  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/prueba-strep  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/salud-hombre  — cambiada 2026-11-21
 
 ## Tanda 62 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)
 
