@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 63 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 07/12/2026
 
+- [ ] https://www.clinicahispanacorazonyvida.com/blog/prueba-tuberculosis-trabajo-escuela-que-sigue  — cambiada 2026-12-07 (post nuevo del blog semanal)
+- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/prueba-tuberculosis-trabajo-escuela-que-sigue  — cambiada 2026-12-07 (post nuevo del blog semanal)
 - [ ] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/services/extraccion-implantes  — cambiada 2026-11-21
@@ -23,8 +25,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-embarazo  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-strep  — cambiada 2026-11-21
 - [ ] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/sueros-vitaminados  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-11-21
 
 ## Tanda 64 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)
 
@@ -34,6 +34,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-30
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-30
+
+## Tanda 75 — cambios del 2026-12-07 (devueltas de la tanda de hoy por el post del blog semanal)
+
+- [ ] https://www.clinicahispanacorazonyvida.com/services/sueros-vitaminados  — cambiada 2026-12-07
+- [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-12-07
 
 ## Tanda 74
 
