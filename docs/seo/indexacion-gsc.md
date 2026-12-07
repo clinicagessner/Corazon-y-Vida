@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 17 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 62 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 06/12/2026
+## Tanda 62 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/sueros-vitaminados  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/alergias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/cirugias-menores  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/condiciones-cronicas  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/electrocardiograma  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/enfermedades-respiratorias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-alcohol-drogas  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-fisico-escolar  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/sueros-vitaminados  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/alergias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/cirugias-menores  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/condiciones-cronicas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/electrocardiograma  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/enfermedades-respiratorias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-alcohol-drogas  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-fisico-escolar  — cambiada 2026-11-21
 
 ## Tanda 63 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)
 
