@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 20 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 63 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 08/12/2026
+## Tanda 63 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 08/12/2026  ✅ PEDIDA 08/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/blog/prueba-tuberculosis-trabajo-escuela-que-sigue  — cambiada 2026-12-07 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/prueba-tuberculosis-trabajo-escuela-que-sigue  — cambiada 2026-12-07 (post nuevo del blog semanal)
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/extraccion-implantes  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/farmacia  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/infecciones-urinarias  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-embarazo  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-strep  — cambiada 2026-11-21
-- [ ] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/blog/prueba-tuberculosis-trabajo-escuela-que-sigue  — cambiada 2026-12-07 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/prueba-tuberculosis-trabajo-escuela-que-sigue  — cambiada 2026-12-07 (post nuevo del blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/extraccion-implantes  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/farmacia  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/infecciones-urinarias  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-embarazo  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-strep  — cambiada 2026-11-21
+- [x] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-11-21
 
 ## Tanda 64 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)
 
