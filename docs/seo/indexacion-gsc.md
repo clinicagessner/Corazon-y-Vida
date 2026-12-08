@@ -6,14 +6,14 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-07; URL Inspection API, datos de hoy 2026-12-07):** 69 de 102 URLs del sitemap indexadas · 33 sin indexar (20 descubierta sin indexar · 11 desconocida · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-08; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 69 de 104 URLs del sitemap indexadas · 35 sin indexar (20 descubierta sin indexar · 11 desconocida · 2 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 9 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-21 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
+20 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 63 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 07/12/2026
+## Tanda 63 — cambios del 2026-11-21 (limpieza §9: equipo médico, sin plazos ni especialidades)  📨 ENVIADA 08/12/2026
 
 - [ ] https://www.clinicahispanacorazonyvida.com/blog/prueba-tuberculosis-trabajo-escuela-que-sigue  — cambiada 2026-12-07 (post nuevo del blog semanal)
 - [ ] https://www.clinicahispanacorazonyvida.com/en/blog/prueba-tuberculosis-trabajo-escuela-que-sigue  — cambiada 2026-12-07 (post nuevo del blog semanal)
@@ -40,13 +40,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/services/sueros-vitaminados  — cambiada 2026-12-07
 - [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-12-07
 
-## Tanda 74
+## Tanda 76
 
 - [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-11-16 · 7 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/anticonceptivos  — cambiada 2026-10-23 · descubierta sin indexar · pedida 2026-11-08 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/curacion-heridas  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/drenaje-abscesos  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-dot  — cambiada 2026-11-24 · desconocida · pedida 2026-11-24 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/suturas-heridas  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-07 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/unas-encarnadas  — cambiada 2026-09-15 · desconocida · pedida 2026-11-08 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/vacunas  — cambiada 2026-10-12 · descubierta sin indexar · pedida 2026-11-11 · 0 impr.
