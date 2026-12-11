@@ -13,8 +13,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 47 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 77 — cambios del 2026-12-11 (promo chequeos en familia)
+## Tanda 77 — cambios del 2026-12-11 (promo chequeos en familia; landings de Ads de urología y ginecología)  📨 ENVIADA 11/12/2026
 
+- [ ] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/salud-hombre  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [ ] https://www.clinicahispanacorazonyvida.com/services/ginecologia  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/ginecologia  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [ ] https://www.clinicahispanacorazonyvida.com/services  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
 - [ ] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-11
 - [ ] https://www.clinicahispanacorazonyvida.com/promociones  — cambiada 2026-12-11
@@ -42,7 +48,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/services/drenaje-abscesos  — cambiada 2026-10-04 · desconocida · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/enfermedades-transmision-sexual  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/examen-dot  — cambiada 2026-11-24 · descubierta sin indexar · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/ginecologia  — cambiada 2026-11-21 · desconocida · pedida 2026-11-21 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/suturas-heridas  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-11-19 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/unas-encarnadas  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-11-21 · 0 impr.
 
