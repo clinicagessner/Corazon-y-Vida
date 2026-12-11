@@ -52,6 +52,16 @@
     ],
     "original": 1080
   },
+  "/images/promotions/chequeos-buen-ano.webp": {
+    "widths": [
+      256,
+      384,
+      512,
+      640,
+      828
+    ],
+    "original": 1122
+  },
   "/images/promotions/control-ginecologico-prenatal.webp": {
     "widths": [
       256,
@@ -276,6 +286,16 @@
     ],
     "original": 1024
   },
+  "/images/services/examenes-inmigracion.webp": {
+    "widths": [
+      256,
+      384,
+      512,
+      640,
+      828
+    ],
+    "original": 1024
+  },
   "/images/services/examenes-sangre.webp": {
     "widths": [
       256,
@@ -417,16 +437,6 @@
     "original": 1024
   },
   "/images/services/vacunas.webp": {
-    "widths": [
-      256,
-      384,
-      512,
-      640,
-      828
-    ],
-    "original": 1024
-  },
-  "/images/services/examenes-inmigracion.webp": {
     "widths": [
       256,
       384,
