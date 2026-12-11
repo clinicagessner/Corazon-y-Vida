@@ -27,8 +27,9 @@ const AI_AND_SEARCH_BOTS = [
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [
-      { userAgent: "*", allow: "/", disallow: ["/api/", "/admin/"] },
-      { userAgent: AI_AND_SEARCH_BOTS, allow: "/", disallow: ["/api/", "/admin/"] },
+      // /*?_rsc= = precargas internas de Next.js: que Google gaste el rastreo en los servicios
+      { userAgent: "*", allow: "/", disallow: ["/api/", "/admin/", "/*?_rsc="] },
+      { userAgent: AI_AND_SEARCH_BOTS, allow: "/", disallow: ["/api/", "/admin/", "/*?_rsc="] },
       { userAgent: "CCBot", disallow: "/" },
     ],
     sitemap: `${SITE_CONFIG.baseUrl}/sitemap.xml`,
