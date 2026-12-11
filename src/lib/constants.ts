@@ -47,6 +47,7 @@ export const SOCIAL_LINKS: SocialLinks = {
   yelp: "https://www.yelp.com/biz/clinica-hispana-corazon-y-vida-pasadena",
   pinterest: "https://www.pinterest.com/clinicahispanacorazonyvida/",
   nextdoor: "https://nextdoor.com/page/clinica-hispana-corazon-y-vida-pasadena-tx/",
+  linkedin: "https://www.linkedin.com/company/clinica-hispana-corazon-y-vida/",
   // PENDIENTE google: URL de reseñas de Google cuando exista
 };
 
