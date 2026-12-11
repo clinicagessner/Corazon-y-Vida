@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 47 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-13).
 <!-- /tandas:auto -->
 
-## Tanda 77 — cambios del 2026-12-11 (promo chequeos en familia; landings de Ads de urología y ginecología)  📨 ENVIADA 11/12/2026
+## Tanda 77 — cambios del 2026-12-11 (promo chequeos en familia; landings de Ads de urología y ginecología)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/salud-hombre  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
-- [ ] https://www.clinicahispanacorazonyvida.com/services/ginecologia  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/ginecologia  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
-- [ ] https://www.clinicahispanacorazonyvida.com/services  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
-- [ ] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacorazonyvida.com/promociones  — cambiada 2026-12-11
-- [ ] https://www.clinicahispanacorazonyvida.com/en/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/salud-hombre  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [x] https://www.clinicahispanacorazonyvida.com/services/ginecologia  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/ginecologia  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [x] https://www.clinicahispanacorazonyvida.com/services  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [x] https://www.clinicahispanacorazonyvida.com/en/services  — cambiada 2026-12-11 (landings de Ads: urología/salud del hombre y ginecología)
+- [x] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacorazonyvida.com/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicahispanacorazonyvida.com/en/promociones  — cambiada 2026-12-11
 
 ## Tanda 78
 
