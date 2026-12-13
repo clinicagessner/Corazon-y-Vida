@@ -13,12 +13,12 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 31 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 78  📨 ENVIADA 12/12/2026
+## Tanda 78  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examenes-inmigracion  — cambiada 2026-12-11 · rastreada 2026-11-17 · indexada · pedida 2026-11-29 · 13 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/farmacia  — cambiada 2026-12-11 · rastreada 2026-11-17 · indexada · pedida 2026-12-08 · 9 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examenes-inmigracion  — cambiada 2026-12-11 · desconocida · pedida 2026-11-29 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/farmacia  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-inmigracion  — cambiada 2026-12-11 · rastreada 2026-11-17 · indexada · pedida 2026-11-29 · 13 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/farmacia  — cambiada 2026-12-11 · rastreada 2026-11-17 · indexada · pedida 2026-12-08 · 9 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examenes-inmigracion  — cambiada 2026-12-11 · desconocida · pedida 2026-11-29 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/farmacia  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
