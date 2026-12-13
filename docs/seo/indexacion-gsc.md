@@ -6,19 +6,13 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-11: antiguos (2026-12-11): --sin-fetch):** 71 de 104 URLs del sitemap indexadas · 33 sin indexar (19 descubierta sin indexar · 12 desconocida · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-11: antiguos (2026-12-11): --sin-fetch):** 71 de 104 URLs del sitemap indexadas · 33 sin indexar (19 descubierta sin indexar · 12 desconocida · 2 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-31 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+33 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
+Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios.
 <!-- /tandas:auto -->
-
-## Tanda 78  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
-
-- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-inmigracion  — cambiada 2026-12-11 · rastreada 2026-11-17 · indexada · pedida 2026-11-29 · 13 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/services/farmacia  — cambiada 2026-12-11 · rastreada 2026-11-17 · indexada · pedida 2026-12-08 · 9 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/examenes-inmigracion  — cambiada 2026-12-11 · desconocida · pedida 2026-11-29 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/farmacia  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -482,3 +476,10 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 - [x] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-11
 - [x] https://www.clinicahispanacorazonyvida.com/promociones  — cambiada 2026-12-11
 - [x] https://www.clinicahispanacorazonyvida.com/en/promociones  — cambiada 2026-12-11
+
+## Tanda 78  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
+
+- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-inmigracion  — cambiada 2026-12-11 · rastreada 2026-11-17 · indexada · pedida 2026-11-29 · 13 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/farmacia  — cambiada 2026-12-11 · rastreada 2026-11-17 · indexada · pedida 2026-12-08 · 9 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examenes-inmigracion  — cambiada 2026-12-11 · desconocida · pedida 2026-11-29 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/farmacia  — cambiada 2026-12-11 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
