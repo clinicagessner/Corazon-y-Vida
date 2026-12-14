@@ -6,13 +6,16 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-11: antiguos (2026-12-11): --sin-fetch):** 71 de 104 URLs del sitemap indexadas · 33 sin indexar (19 descubierta sin indexar · 12 desconocida · 2 rastreada sin indexar).
+**Estado (actualizado 2026-12-14; URL Inspection API, datos de hoy 2026-12-14):** 70 de 104 URLs del sitemap indexadas · 34 sin indexar (20 descubierta sin indexar · 11 desconocida · 3 rastreada sin indexar).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 33 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
-Nada pendiente: todas las URLs están indexadas y Google ya rastreó los cambios.
 <!-- /tandas:auto -->
+
+## Tanda 79  📨 ENVIADA 14/12/2026
+
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-10-13 · 16 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
