@@ -13,11 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 33 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-17).
 <!-- /tandas:auto -->
 
-## Tanda 79  📨 ENVIADA 14/12/2026
-- [ ] https://www.clinicahispanacorazonyvida.com/blog/verrugas-manos-pies-por-que-salen-extraccion  — cambiada 2026-12-14 (post del blog semanal)
-- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/verrugas-manos-pies-por-que-salen-extraccion  — cambiada 2026-12-14 (post del blog semanal)
+## Tanda 79  📨 ENVIADA 14/12/2026  ✅ PEDIDA 14/12/2026
+- [x] https://www.clinicahispanacorazonyvida.com/blog/verrugas-manos-pies-por-que-salen-extraccion  — cambiada 2026-12-14 (post del blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/verrugas-manos-pies-por-que-salen-extraccion  — cambiada 2026-12-14 (post del blog semanal)
 
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-10-13 · 16 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-10-13 · 16 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
