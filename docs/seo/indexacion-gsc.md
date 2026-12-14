@@ -14,6 +14,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 <!-- /tandas:auto -->
 
 ## Tanda 79  📨 ENVIADA 14/12/2026
+- [ ] https://www.clinicahispanacorazonyvida.com/blog/verrugas-manos-pies-por-que-salen-extraccion  — cambiada 2026-12-14 (post del blog semanal)
+- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/verrugas-manos-pies-por-que-salen-extraccion  — cambiada 2026-12-14 (post del blog semanal)
 
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-10-13 · 16 impr.
 
