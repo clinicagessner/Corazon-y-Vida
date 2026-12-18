@@ -6,18 +6,22 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-17; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 70 de 106 URLs del sitemap indexadas · 36 sin indexar (20 descubierta sin indexar · 11 desconocida · 3 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-18; URL Inspection API, datos ANTIGUOS del 2026-12-14: antiguos (2026-12-14): --sin-fetch):** 70 de 106 URLs del sitemap indexadas · 36 sin indexar (20 descubierta sin indexar · 11 desconocida · 3 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 7 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-33 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
+29 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-20).
 <!-- /tandas:auto -->
 
-## Tanda 80  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
+## Tanda 81  📨 ENVIADA 18/12/2026
 
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-03 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21 · desconocida · pedida 2026-12-03 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-fisico-escolar  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-heces  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examenes-sangre  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/extraccion-implantes  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/infecciones-urinarias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-embarazo  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-strep  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -495,3 +499,9 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 - [x] https://www.clinicahispanacorazonyvida.com/en/blog/verrugas-manos-pies-por-que-salen-extraccion  — cambiada 2026-12-14 (post del blog semanal)
 
 - [x] https://www.clinicahispanacorazonyvida.com/en/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-10-13 · 16 impr.
+
+## Tanda 80  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
+
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21 · desconocida · pedida 2026-12-03 · 0 impr.
