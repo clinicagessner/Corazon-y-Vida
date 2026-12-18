@@ -13,11 +13,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 33 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-18).
 <!-- /tandas:auto -->
 
-## Tanda 80  📨 ENVIADA 17/12/2026
+## Tanda 80  📨 ENVIADA 17/12/2026  ✅ PEDIDA 18/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21 · desconocida · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-03 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-11-21 · desconocida · pedida 2026-12-03 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
