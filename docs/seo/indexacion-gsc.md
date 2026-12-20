@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 23 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
 <!-- /tandas:auto -->
 
-## Tanda 81  📨 ENVIADA 20/12/2026
+## Tanda 81  📨 ENVIADA 20/12/2026  ✅ PEDIDA 20/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-fisico-escolar  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-heces  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examenes-sangre  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/extraccion-implantes  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/infecciones-urinarias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-embarazo  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-strep  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/cirugias-menores  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/condiciones-cronicas  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/enfermedades-respiratorias  — cambiada 2026-11-21 · rastreada 2026-11-17 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-fisico-escolar  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-heces  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examenes-sangre  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/extraccion-implantes  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/infecciones-urinarias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/prueba-embarazo  — cambiada 2026-11-21 · desconocida · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/prueba-strep  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-04 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/cirugias-menores  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/condiciones-cronicas  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/enfermedades-respiratorias  — cambiada 2026-11-21 · rastreada 2026-11-17 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
 
 ## Tanda 82
 
