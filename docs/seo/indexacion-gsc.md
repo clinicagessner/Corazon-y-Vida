@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 82  📨 ENVIADA 21/12/2026
 
+- [ ] https://www.clinicahispanacorazonyvida.com/blog/corazon-acelerado-despues-fiestas-alcohol-cafe-ekg  — post nuevo 2026-12-21 (blog semanal)
+- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/corazon-acelerado-despues-fiestas-alcohol-cafe-ekg  — post nuevo 2026-12-21 (blog semanal)
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/sueros-vitaminados  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-11-21 · desconocida · pedida 2026-12-06 · 0 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
