@@ -6,20 +6,16 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-21; URL Inspection API, datos de hoy 2026-12-21):** 72 de 106 URLs del sitemap indexadas · 34 sin indexar (18 desconocida · 13 descubierta sin indexar · 3 rastreada sin indexar).
+**Estado (actualizado 2026-12-22; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 72 de 108 URLs del sitemap indexadas · 36 sin indexar (18 desconocida · 13 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 3 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 1 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-31 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-22).
+35 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-23).
 <!-- /tandas:auto -->
 
-## Tanda 82  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
+## Tanda 83  📨 ENVIADA 22/12/2026
 
-- [x] https://www.clinicahispanacorazonyvida.com/blog/corazon-acelerado-despues-fiestas-alcohol-cafe-ekg  — post nuevo 2026-12-21 (blog semanal)
-- [x] https://www.clinicahispanacorazonyvida.com/en/blog/corazon-acelerado-despues-fiestas-alcohol-cafe-ekg  — post nuevo 2026-12-21 (blog semanal)
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/sueros-vitaminados  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-11-21 · desconocida · pedida 2026-12-06 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-11-21 · desconocida · pedida 2026-12-08 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -516,3 +512,11 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 - [x] https://www.clinicahispanacorazonyvida.com/services/cirugias-menores  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [x] https://www.clinicahispanacorazonyvida.com/services/condiciones-cronicas  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [x] https://www.clinicahispanacorazonyvida.com/services/enfermedades-respiratorias  — cambiada 2026-11-21 · rastreada 2026-11-17 · rastreada sin indexar · pedida 2026-12-06 · 0 impr.
+
+## Tanda 82  📨 ENVIADA 21/12/2026  ✅ PEDIDA 21/12/2026
+
+- [x] https://www.clinicahispanacorazonyvida.com/blog/corazon-acelerado-despues-fiestas-alcohol-cafe-ekg  — post nuevo 2026-12-21 (blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/corazon-acelerado-despues-fiestas-alcohol-cafe-ekg  — post nuevo 2026-12-21 (blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/sueros-vitaminados  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-11-21 · desconocida · pedida 2026-12-06 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
