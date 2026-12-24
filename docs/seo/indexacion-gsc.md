@@ -17,6 +17,13 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-dot  — cambiada 2026-11-24 · desconocida · pedida 2026-12-10 · 0 impr.
 
+## Tanda 86 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicahispanacorazonyvida.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacorazonyvida.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-25
+
 ## Tanda 85
 
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services/suturas-heridas  — cambiada 2026-10-04 · desconocida · pedida 2026-12-10 · 0 impr.
