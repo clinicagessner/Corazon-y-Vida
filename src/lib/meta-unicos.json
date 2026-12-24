@@ -1,0 +1,17 @@
+{
+ "es|services|condiciones-cronicas": {
+  "t": "Control de Diabetes, Hipertensión y Colesterol | Corazón y Vida"
+ },
+ "es|services|enfermedades-respiratorias": {
+  "t": "Pruebas de Flu y COVID y Enfermedades Respiratorias | Corazón y Vida"
+ },
+ "en|services|enfermedades-respiratorias": {
+  "t": "Flu & COVID Testing and Respiratory Illness Care | Corazón y Vida"
+ },
+ "es|services|infecciones-urinarias": {
+  "t": "Examen de Orina y Tratamiento de Infecciones Urinarias | Corazón y Vida"
+ },
+ "es|services|enfermedades-transmision-sexual": {
+  "t": "Pruebas de Enfermedades de Transmisión Sexual (STD) | Corazón y Vida"
+ }
+}
