@@ -6,24 +6,22 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-23; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 72 de 108 URLs del sitemap indexadas · 36 sin indexar (18 desconocida · 13 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 72 de 108 URLs del sitemap indexadas · 36 sin indexar (18 desconocida · 13 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 8 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 0 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 4 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-27 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
+32 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-25).
 <!-- /tandas:auto -->
 
-## Tanda 83  📨 ENVIADA 23/12/2026  ✅ PEDIDA 24/12/2026
+## Tanda 84  📨 ENVIADA 24/12/2026
 
-- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-11-21 · desconocida · pedida 2026-12-08 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-12-09 · 7 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-12-09 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/curacion-heridas  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/drenaje-abscesos  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-15 · desconocida · pedida 2026-12-09 · 0 impr.
-- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-dot  — cambiada 2026-11-24 · desconocida · pedida 2026-12-10 · 0 impr.
+
+## Tanda 85
+
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/suturas-heridas  — cambiada 2026-10-04 · desconocida · pedida 2026-12-10 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/unas-encarnadas  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-12-10 · 0 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/en/services/vacunas  — cambiada 2026-10-12 · desconocida · pedida 2026-12-10 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -528,3 +526,15 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 - [x] https://www.clinicahispanacorazonyvida.com/en/services/sueros-vitaminados  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
 - [x] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-11-21 · desconocida · pedida 2026-12-06 · 0 impr.
 - [x] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-11-21 · descubierta sin indexar · pedida 2026-12-06 · 0 impr.
+
+## Tanda 83  📨 ENVIADA 23/12/2026  ✅ PEDIDA 24/12/2026
+
+- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-11-21 · desconocida · pedida 2026-12-08 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-12-09 · 7 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/curacion-heridas  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/drenaje-abscesos  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-15 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
