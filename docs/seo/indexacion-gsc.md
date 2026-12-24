@@ -13,17 +13,17 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 27 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-24).
 <!-- /tandas:auto -->
 
-## Tanda 83  📨 ENVIADA 23/12/2026
+## Tanda 83  📨 ENVIADA 23/12/2026  ✅ PEDIDA 24/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-11-21 · desconocida · pedida 2026-12-08 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-12-09 · 7 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/curacion-heridas  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/drenaje-abscesos  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-15 · desconocida · pedida 2026-12-09 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-11-21 · desconocida · pedida 2026-12-08 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-10-12 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-12-09 · 7 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/anticonceptivos  — cambiada 2026-10-23 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/curacion-heridas  — cambiada 2026-09-15 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/drenaje-abscesos  — cambiada 2026-10-04 · descubierta sin indexar · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-15 · desconocida · pedida 2026-12-09 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-11-21 · desconocida · pedida 2026-12-09 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
