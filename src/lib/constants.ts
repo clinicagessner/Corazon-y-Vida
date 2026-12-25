@@ -99,16 +99,16 @@ export const SERVICES: Service[] = [
       "chronic disease clinic pasadena"
     ],
     "features": [
-      "Diagnóstico y monitoreo de laboratorio",
-      "Control de glucosa, presión y colesterol",
+      "Plan de alimentación y hábitos",
       "Ajuste de medicamentos",
-      "Plan de alimentación y hábitos"
+      "Control de glucosa, presión y colesterol",
+      "Diagnóstico y monitoreo de laboratorio"
     ],
     "featuresEn": [
-      "Diagnosis and lab monitoring",
-      "Glucose, blood pressure and cholesterol control",
+      "Nutrition and lifestyle plan",
       "Medication adjustment",
-      "Nutrition and lifestyle plan"
+      "Glucose, blood pressure and cholesterol control",
+      "Diagnosis and lab monitoring"
     ],
     "highlighted": true,
     "order": 1
@@ -140,16 +140,16 @@ export const SERVICES: Service[] = [
       "thyroid clinic pasadena"
     ],
     "features": [
-      "Pruebas de función tiroidea (TSH, T3, T4)",
-      "Diagnóstico de hipo e hipertiroidismo",
+      "Seguimiento en español",
       "Tratamiento y ajuste de medicamentos",
-      "Seguimiento en español"
+      "Diagnóstico de hipo e hipertiroidismo",
+      "Pruebas de función tiroidea (TSH, T3, T4)"
     ],
     "featuresEn": [
-      "Thyroid function tests (TSH, T3, T4)",
-      "Diagnosis of hypo- and hyperthyroidism",
+      "Follow-up in Spanish",
       "Treatment and medication adjustment",
-      "Follow-up in Spanish"
+      "Diagnosis of hypo- and hyperthyroidism",
+      "Thyroid function tests (TSH, T3, T4)"
     ],
     "highlighted": false,
     "order": 2
@@ -181,16 +181,16 @@ export const SERVICES: Service[] = [
       "allergy clinic pasadena"
     ],
     "features": [
-      "Evaluación de síntomas y desencadenantes",
-      "Tratamiento de alergias respiratorias y de piel",
+      "Atención en español",
       "Manejo de rinitis y congestión",
-      "Atención en español"
+      "Tratamiento de alergias respiratorias y de piel",
+      "Evaluación de síntomas y desencadenantes"
     ],
     "featuresEn": [
-      "Evaluation of symptoms and triggers",
-      "Treatment of respiratory and skin allergies",
+      "Care in Spanish",
       "Management of rhinitis and congestion",
-      "Care in Spanish"
+      "Treatment of respiratory and skin allergies",
+      "Evaluation of symptoms and triggers"
     ],
     "highlighted": false,
     "order": 3
@@ -222,16 +222,16 @@ export const SERVICES: Service[] = [
       "respiratory illness pasadena"
     ],
     "features": [
-      "Prueba rápida de flu y COVID",
-      "Diagnóstico con prueba rápida",
+      "Atención sin cita en español",
       "Tratamiento de gripe, tos y bronquitis",
-      "Atención sin cita en español"
+      "Diagnóstico con prueba rápida",
+      "Prueba rápida de flu y COVID"
     ],
     "featuresEn": [
-      "Rapid flu and COVID testing",
-      "Rapid-test diagnosis",
+      "Walk-in care in Spanish",
       "Treatment of flu, cough and bronchitis",
-      "Walk-in care in Spanish"
+      "Rapid-test diagnosis",
+      "Rapid flu and COVID testing"
     ],
     "highlighted": false,
     "order": 4
@@ -263,16 +263,16 @@ export const SERVICES: Service[] = [
       "kids physical pasadena"
     ],
     "features": [
-      "Examen físico completo",
-      "Revisión de signos vitales",
+      "Atención en español",
       "Formularios escolares y deportivos llenados",
-      "Atención en español"
+      "Revisión de signos vitales",
+      "Examen físico completo"
     ],
     "featuresEn": [
-      "Complete physical exam",
-      "Vital-signs check",
+      "Care in Spanish",
       "School and sports forms completed",
-      "Care in Spanish"
+      "Vital-signs check",
+      "Complete physical exam"
     ],
     "highlighted": false,
     "order": 5
@@ -307,16 +307,16 @@ export const SERVICES: Service[] = [
       "family planning pasadena"
     ],
     "features": [
-      "Papanicolaou y chequeo ginecológico",
-      "Cultivos vaginales",
+      "Atención privada en español",
       "Tratamiento de infecciones vaginales",
-      "Atención privada en español"
+      "Cultivos vaginales",
+      "Papanicolaou y chequeo ginecológico"
     ],
     "featuresEn": [
-      "Pap smear and gynecological checkup",
-      "Vaginal cultures",
+      "Private care in Spanish",
       "Treatment of vaginal infections",
-      "Private care in Spanish"
+      "Vaginal cultures",
+      "Pap smear and gynecological checkup"
     ],
     "highlighted": true,
     "order": 6
@@ -348,16 +348,16 @@ export const SERVICES: Service[] = [
       "pregnancy testing pasadena"
     ],
     "features": [
-      "Prueba de embarazo confiable",
-      "Confirmación médica",
+      "Atención en español",
       "Orientación sobre próximos pasos",
-      "Atención en español"
+      "Confirmación médica",
+      "Prueba de embarazo confiable"
     ],
     "featuresEn": [
-      "Reliable pregnancy test",
-      "Medical confirmation",
+      "Care in Spanish",
       "Guidance on next steps",
-      "Care in Spanish"
+      "Medical confirmation",
+      "Reliable pregnancy test"
     ],
     "highlighted": false,
     "order": 7
@@ -389,16 +389,16 @@ export const SERVICES: Service[] = [
       "birth control pills pasadena"
     ],
     "features": [
-      "Orientación personalizada",
-      "Pastillas e inyección anticonceptiva",
+      "Atención en español",
       "Inicio y seguimiento del método",
-      "Atención en español"
+      "Pastillas e inyección anticonceptiva",
+      "Orientación personalizada"
     ],
     "featuresEn": [
-      "Personalized guidance",
-      "Birth control pills and injection",
+      "Care in Spanish",
       "Method start and follow-up",
-      "Care in Spanish"
+      "Birth control pills and injection",
+      "Personalized guidance"
     ],
     "highlighted": false,
     "order": 8
@@ -430,16 +430,16 @@ export const SERVICES: Service[] = [
       "birth control implant removal pasadena"
     ],
     "features": [
-      "Procedimiento ambulatorio",
-      "Anestesia local",
+      "Cuidado posterior explicado",
       "Personal capacitado",
-      "Cuidado posterior explicado"
+      "Anestesia local",
+      "Procedimiento ambulatorio"
     ],
     "featuresEn": [
-      "Outpatient procedure",
-      "Local anesthesia",
+      "After-care explained",
       "Trained staff",
-      "After-care explained"
+      "Local anesthesia",
+      "Outpatient procedure"
     ],
     "highlighted": false,
     "order": 9
@@ -473,16 +473,16 @@ export const SERVICES: Service[] = [
       "mens health checkup pasadena"
     ],
     "features": [
-      "Antígeno prostático (PSA)",
-      "Nivel de testosterona",
+      "Resultados explicados en español",
       "Chequeo general del hombre",
-      "Resultados explicados en español"
+      "Nivel de testosterona",
+      "Antígeno prostático (PSA)"
     ],
     "featuresEn": [
-      "Prostate antigen (PSA)",
-      "Testosterone level",
+      "Results explained in Spanish",
       "General men's checkup",
-      "Results explained in Spanish"
+      "Testosterone level",
+      "Prostate antigen (PSA)"
     ],
     "highlighted": true,
     "order": 10
@@ -514,16 +514,16 @@ export const SERVICES: Service[] = [
       "clinical lab pasadena"
     ],
     "features": [
-      "Biometría y química sanguínea",
-      "Glucosa, colesterol y triglicéridos",
+      "Resultados explicados en español",
       "Pruebas de tiroides, hígado y riñón",
-      "Resultados explicados en español"
+      "Glucosa, colesterol y triglicéridos",
+      "Biometría y química sanguínea"
     ],
     "featuresEn": [
-      "CBC and blood chemistry",
-      "Glucose, cholesterol and triglycerides",
+      "Results explained in Spanish",
       "Thyroid, liver and kidney tests",
-      "Results explained in Spanish"
+      "Glucose, cholesterol and triglycerides",
+      "CBC and blood chemistry"
     ],
     "highlighted": true,
     "order": 11
@@ -555,16 +555,16 @@ export const SERVICES: Service[] = [
       "uti doctor pasadena"
     ],
     "features": [
-      "Examen de orina en la clínica",
-      "Diagnóstico de infección urinaria",
+      "Atención sin cita en español",
       "Tratamiento y receta a su farmacia",
-      "Atención sin cita en español"
+      "Diagnóstico de infección urinaria",
+      "Examen de orina en la clínica"
     ],
     "featuresEn": [
-      "In-clinic urinalysis",
-      "Diagnosis of urinary infection",
+      "Walk-in care in Spanish",
       "Treatment and prescription to your pharmacy",
-      "Walk-in care in Spanish"
+      "Diagnosis of urinary infection",
+      "In-clinic urinalysis"
     ],
     "highlighted": false,
     "order": 12
@@ -596,16 +596,16 @@ export const SERVICES: Service[] = [
       "stool lab pasadena"
     ],
     "features": [
-      "Análisis de heces fecales",
-      "Detección de parásitos e infecciones",
+      "Resultados explicados en español",
       "Evaluación de síntomas digestivos",
-      "Resultados explicados en español"
+      "Detección de parásitos e infecciones",
+      "Análisis de heces fecales"
     ],
     "featuresEn": [
-      "Stool analysis",
-      "Detection of parasites and infections",
+      "Results explained in Spanish",
       "Digestive symptom evaluation",
-      "Results explained in Spanish"
+      "Detection of parasites and infections",
+      "Stool analysis"
     ],
     "highlighted": false,
     "order": 13
@@ -637,16 +637,16 @@ export const SERVICES: Service[] = [
       "strep throat doctor pasadena"
     ],
     "features": [
-      "Prueba rápida de estreptococo",
-      "Prueba rápida en la clínica",
+      "Atención sin cita en español",
       "Tratamiento si es positivo",
-      "Atención sin cita en español"
+      "Prueba rápida en la clínica",
+      "Prueba rápida de estreptococo"
     ],
     "featuresEn": [
-      "Rapid strep test",
-      "Rapid test at the clinic",
+      "Walk-in care in Spanish",
       "Treatment if positive",
-      "Walk-in care in Spanish"
+      "Rapid test at the clinic",
+      "Rapid strep test"
     ],
     "highlighted": false,
     "order": 14
@@ -678,16 +678,16 @@ export const SERVICES: Service[] = [
       "tb skin test pasadena"
     ],
     "features": [
-      "Prueba cutánea de tuberculosis (PPD)",
-      "Lectura del resultado",
+      "Atención en español",
       "Útil para trabajo y escuela",
-      "Atención en español"
+      "Lectura del resultado",
+      "Prueba cutánea de tuberculosis (PPD)"
     ],
     "featuresEn": [
-      "Tuberculosis skin test (PPD)",
-      "Result reading",
+      "Care in Spanish",
       "Useful for work and school",
-      "Care in Spanish"
+      "Result reading",
+      "Tuberculosis skin test (PPD)"
     ],
     "highlighted": false,
     "order": 15
@@ -719,16 +719,16 @@ export const SERVICES: Service[] = [
       "sti testing pasadena"
     ],
     "features": [
-      "Pruebas confidenciales y sin juicios",
-      "Evaluación de síntomas y riesgo",
+      "Atención en español",
       "Tratamiento disponible",
-      "Atención en español"
+      "Evaluación de síntomas y riesgo",
+      "Pruebas confidenciales y sin juicios"
     ],
     "featuresEn": [
-      "Confidential, judgment-free testing",
-      "Symptom and risk assessment",
+      "Care in Spanish",
       "Treatment available",
-      "Care in Spanish"
+      "Symptom and risk assessment",
+      "Confidential, judgment-free testing"
     ],
     "highlighted": false,
     "order": 16
@@ -760,16 +760,16 @@ export const SERVICES: Service[] = [
       "drug screening pasadena"
     ],
     "features": [
-      "Prueba de drogas para empleo",
-      "Prueba de alcohol",
+      "Documentación del resultado",
       "Proceso rápido",
-      "Documentación del resultado"
+      "Prueba de alcohol",
+      "Prueba de drogas para empleo"
     ],
     "featuresEn": [
-      "Drug test for employment",
-      "Alcohol test",
+      "Result documentation",
       "Fast process",
-      "Result documentation"
+      "Alcohol test",
+      "Drug test for employment"
     ],
     "highlighted": false,
     "order": 17
@@ -801,16 +801,16 @@ export const SERVICES: Service[] = [
       "ecg pasadena spanish"
     ],
     "features": [
-      "Estudio rápido y sin dolor",
-      "Evaluación del ritmo cardiaco",
+      "Resultados en español",
       "Útil para exámenes médicos",
-      "Resultados en español"
+      "Evaluación del ritmo cardiaco",
+      "Estudio rápido y sin dolor"
     ],
     "featuresEn": [
-      "Fast and painless test",
-      "Heart-rhythm evaluation",
+      "Results in Spanish",
       "Useful for medical exams",
-      "Results in Spanish"
+      "Heart-rhythm evaluation",
+      "Fast and painless test"
     ],
     "highlighted": false,
     "order": 18
@@ -842,16 +842,16 @@ export const SERVICES: Service[] = [
       "abdominal ultrasound pasadena"
     ],
     "features": [
-      "Ultrasonido abdominal y pélvico",
-      "Ultrasonido de embarazo",
+      "Atención en español",
       "Equipo moderno",
-      "Atención en español"
+      "Ultrasonido de embarazo",
+      "Ultrasonido abdominal y pélvico"
     ],
     "featuresEn": [
-      "Abdominal and pelvic ultrasound",
-      "Pregnancy ultrasound",
+      "Care in Spanish",
       "Modern equipment",
-      "Care in Spanish"
+      "Pregnancy ultrasound",
+      "Abdominal and pelvic ultrasound"
     ],
     "highlighted": false,
     "order": 19
@@ -883,16 +883,16 @@ export const SERVICES: Service[] = [
       "dot medical exam pasadena"
     ],
     "features": [
-      "Certificado médico DOT impreso",
-      "Para licencia CDL",
+      "Atención en español",
       "Proceso rápido",
-      "Atención en español"
+      "Para licencia CDL",
+      "Certificado médico DOT impreso"
     ],
     "featuresEn": [
-      "Printed DOT medical certificate",
-      "For CDL license",
+      "Care in Spanish",
       "Fast process",
-      "Care in Spanish"
+      "For CDL license",
+      "Printed DOT medical certificate"
     ],
     "highlighted": true,
     "order": 20
@@ -924,16 +924,16 @@ export const SERVICES: Service[] = [
       "uscis authorized doctor pasadena"
     ],
     "features": [
-      "Médico autorizado (civil surgeon)",
-      "Formulario I-693 sellado",
+      "Proceso explicado en español",
       "Vacunas requeridas disponibles",
-      "Proceso explicado en español"
+      "Formulario I-693 sellado",
+      "Médico autorizado (civil surgeon)"
     ],
     "featuresEn": [
-      "Authorized civil surgeon",
-      "Sealed Form I-693",
+      "Process explained in Spanish",
       "Required vaccines available",
-      "Process explained in Spanish"
+      "Sealed Form I-693",
+      "Authorized civil surgeon"
     ],
     "highlighted": false,
     "order": 21
@@ -965,16 +965,16 @@ export const SERVICES: Service[] = [
       "tdap vaccine pasadena"
     ],
     "features": [
-      "Vacuna contra la influenza (flu)",
-      "Toxoide tetánico",
+      "Atención en español",
       "Aplicación por personal médico",
-      "Atención en español"
+      "Toxoide tetánico",
+      "Vacuna contra la influenza (flu)"
     ],
     "featuresEn": [
-      "Influenza (flu) vaccine",
-      "Tetanus toxoid",
+      "Care in Spanish",
       "Administered by medical staff",
-      "Care in Spanish"
+      "Tetanus toxoid",
+      "Influenza (flu) vaccine"
     ],
     "highlighted": false,
     "order": 22
@@ -1006,16 +1006,16 @@ export const SERVICES: Service[] = [
       "vitamin drip pasadena"
     ],
     "features": [
-      "Suero intravenoso de vitamina B12",
-      "Evaluación previa",
+      "Atención en español",
       "Aplicación por personal médico",
-      "Atención en español"
+      "Evaluación previa",
+      "Suero intravenoso de vitamina B12"
     ],
     "featuresEn": [
-      "Intravenous vitamin B12 drip",
-      "Brief evaluation first",
+      "Care in Spanish",
       "Administered by medical staff",
-      "Care in Spanish"
+      "Brief evaluation first",
+      "Intravenous vitamin B12 drip"
     ],
     "highlighted": false,
     "order": 23
@@ -1047,16 +1047,16 @@ export const SERVICES: Service[] = [
       "cut treatment pasadena"
     ],
     "features": [
-      "Cierre de heridas con suturas",
-      "Limpieza y desinfección",
+      "Indicaciones de cuidado posterior",
       "En la misma consulta, sin cita",
-      "Indicaciones de cuidado posterior"
+      "Limpieza y desinfección",
+      "Cierre de heridas con suturas"
     ],
     "featuresEn": [
-      "Wound closure with sutures",
-      "Cleaning and disinfection",
+      "After-care instructions",
       "Done during the same visit, walk-in",
-      "After-care instructions"
+      "Cleaning and disinfection",
+      "Wound closure with sutures"
     ],
     "highlighted": false,
     "order": 24
@@ -1088,16 +1088,16 @@ export const SERVICES: Service[] = [
       "wound cleaning pasadena"
     ],
     "features": [
-      "Limpieza y desinfección",
-      "Cambio de vendajes",
+      "Atención en español",
       "Seguimiento de la cicatrización",
-      "Atención en español"
+      "Cambio de vendajes",
+      "Limpieza y desinfección"
     ],
     "featuresEn": [
-      "Cleaning and disinfection",
-      "Dressing changes",
+      "Care in Spanish",
       "Healing follow-up",
-      "Care in Spanish"
+      "Dressing changes",
+      "Cleaning and disinfection"
     ],
     "highlighted": false,
     "order": 25
@@ -1129,16 +1129,16 @@ export const SERVICES: Service[] = [
       "lipoma removal pasadena"
     ],
     "features": [
-      "Procedimientos ambulatorios",
-      "Anestesia local",
+      "Cuidado posterior explicado",
       "Extracción de lunares, quistes y lipomas",
-      "Cuidado posterior explicado"
+      "Anestesia local",
+      "Procedimientos ambulatorios"
     ],
     "featuresEn": [
-      "Outpatient procedures",
-      "Local anesthesia",
+      "After-care explained",
       "Removal of moles, cysts and lipomas",
-      "After-care explained"
+      "Local anesthesia",
+      "Outpatient procedures"
     ],
     "highlighted": false,
     "order": 26
@@ -1170,16 +1170,16 @@ export const SERVICES: Service[] = [
       "boil treatment pasadena"
     ],
     "features": [
-      "Drenaje del absceso",
-      "Limpieza y desinfección",
+      "Indicaciones de cuidado posterior",
       "Anestesia local",
-      "Indicaciones de cuidado posterior"
+      "Limpieza y desinfección",
+      "Drenaje del absceso"
     ],
     "featuresEn": [
-      "Abscess drainage",
-      "Cleaning and disinfection",
+      "After-care instructions",
       "Local anesthesia",
-      "After-care instructions"
+      "Cleaning and disinfection",
+      "Abscess drainage"
     ],
     "highlighted": false,
     "order": 27
@@ -1211,16 +1211,16 @@ export const SERVICES: Service[] = [
       "toenail doctor pasadena"
     ],
     "features": [
-      "Tratamiento de la uña encarnada",
-      "Anestesia local",
+      "Indicaciones de cuidado posterior",
       "Alivio del dolor",
-      "Indicaciones de cuidado posterior"
+      "Anestesia local",
+      "Tratamiento de la uña encarnada"
     ],
     "featuresEn": [
-      "Ingrown toenail treatment",
-      "Local anesthesia",
+      "After-care instructions",
       "Pain relief",
-      "After-care instructions"
+      "Local anesthesia",
+      "Ingrown toenail treatment"
     ],
     "highlighted": false,
     "order": 28
@@ -1252,16 +1252,16 @@ export const SERVICES: Service[] = [
       "walk-in clinic prescription pasadena"
     ],
     "features": [
-      "Receta enviada a la farmacia que usted elija",
-      "Indicaciones del tratamiento en español",
+      "Sin papeles que se pierdan",
       "Recoge su medicamento cuando le convenga",
-      "Sin papeles que se pierdan"
+      "Indicaciones del tratamiento en español",
+      "Receta enviada a la farmacia que usted elija"
     ],
     "featuresEn": [
-      "Prescription sent to the pharmacy you choose",
-      "Treatment instructions in Spanish",
+      "No paper to lose",
       "Pick up your medication when it suits you",
-      "No paper to lose"
+      "Treatment instructions in Spanish",
+      "Prescription sent to the pharmacy you choose"
     ],
     "highlighted": false,
     "order": 29
