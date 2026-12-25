@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 26 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
 
-## Tanda 86 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
+## Tanda 86 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026  ✅ PEDIDA 25/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/en/promociones  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/services/infecciones-urinarias  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacorazonyvida.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacorazonyvida.com/services/condiciones-cronicas  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacorazonyvida.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-dot  — cambiada 2026-11-24 · desconocida · pedida 2026-12-10 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/farmacia  — cambiada 2026-12-24 · rastreada 2026-11-17 · indexada · pedida 2026-12-12 · 17 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/en/promociones  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/services/infecciones-urinarias  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacorazonyvida.com/services/enfermedades-transmision-sexual  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacorazonyvida.com/services/condiciones-cronicas  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacorazonyvida.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-dot  — cambiada 2026-11-24 · desconocida · pedida 2026-12-10 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/farmacia  — cambiada 2026-12-24 · rastreada 2026-11-17 · indexada · pedida 2026-12-12 · 17 impr.
 
 ## Tanda 88
 
