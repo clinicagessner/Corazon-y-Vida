@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
-## Tanda 89 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 26/12/2026
+## Tanda 89 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/services/sueros-vitaminados  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/services/vacunas  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/services/drenaje-abscesos  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/services/extraccion-implantes  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-strep  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-24 · 69 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-12-08 · 34 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/services/sueros-vitaminados  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/services/vacunas  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/services/drenaje-abscesos  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/services/extraccion-implantes  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-strep  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-12-25
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-24 · 69 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-12-08 · 34 impr.
 
 ## Tanda 90
 
