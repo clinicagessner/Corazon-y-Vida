@@ -6,17 +6,15 @@ poner `✅ PEDIDA dd/mm/aaaa` en su encabezado. Límite: 10 peticiones al día p
 Propiedad: `https://www.clinicahispanacorazonyvida.com/`, cuenta **chcorazonyvida@gmail.com**.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 72 de 108 URLs del sitemap indexadas · 36 sin indexar (18 desconocida · 13 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-26; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 72 de 108 URLs del sitemap indexadas · 36 sin indexar (18 desconocida · 13 descubierta sin indexar · 3 rastreada sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 46 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 5 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-04).
 <!-- /tandas:auto -->
 
-## Tanda 89 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)
+## Tanda 89 — cambios del 2026-12-25 (texto propio por clínica (tarjetas, walk-in, plantilla) y metas)  📨 ENVIADA 26/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/  — cambiada 2026-12-25
-- [ ] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacorazonyvida.com/services  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacorazonyvida.com/en/services  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacorazonyvida.com/services/sueros-vitaminados  — cambiada 2026-12-25
@@ -25,11 +23,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/services/extraccion-implantes  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-strep  — cambiada 2026-12-25
 - [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-12-25
+- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-24 · 69 impr.
+- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-12-08 · 34 impr.
 
 ## Tanda 90
 
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-24 · 69 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-12-08 · 34 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-11-17 · 26 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-12-06 · 23 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-12-12 · 23 impr.
