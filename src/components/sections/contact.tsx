@@ -8,7 +8,7 @@ export async function Contact() {
   const t = await getTranslations("contact");
 
   return (
-    <section id="contacto" className="py-20 md:py-28 bg-red-warm">
+    <section id="contacto" className="py-20 md:py-28 overflow-x-clip bg-red-warm">
       <div className="container mx-auto px-4">
         {/* Section Header */}
         <SectionHeader
