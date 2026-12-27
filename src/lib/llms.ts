@@ -4,6 +4,14 @@ import { getServiceFAQs } from "@/lib/service-faqs";
 import { getLocalizedService } from "@/lib/utils";
 import es from "@/messages/es.json";
 import en from "@/messages/en.json";
+import { I693_AVISO, I693_PAUSADO, I693_POST_SLUGS, I693_SERVICE_SLUGS } from "@/lib/pausas";
+
+/** Coletilla del I-693 pausado: los asistentes de IA citan llms.txt tal cual. */
+const pausaEn = (slug: string, slugs: string[]) =>
+  I693_PAUSADO && slugs.includes(slug) ? " (Temporarily paused until further notice.)" : "";
+const AVISO_I693 = I693_PAUSADO
+  ? [`${I693_AVISO.en.label}: ${I693_AVISO.en.text} All other services continue as usual.`, `${I693_AVISO.es.label}: ${I693_AVISO.es.text} Los demás servicios siguen con normalidad.`, ""]
+  : [];
 
 // llms.txt y llms-full.txt se generan desde los mismos datos que las páginas
 // (servicios, promociones, posts, FAQ, contacto), así nunca vuelven a quedar
@@ -55,7 +63,7 @@ export function buildLlmsTxt(): string {
   const posts = getBlogPosts("en");
   const L: string[] = [];
   L.push(`# ${SITE_CONFIG.name} — Pasadena, TX`, "", `> ${en.metadata.description}`, "");
-  L.push("## About", "", ENTITY_EN, "", ENTITY_ES, "");
+  L.push("## About", "", ENTITY_EN, "", ENTITY_ES, "", ...AVISO_I693);
   L.push(
     "## Location and contact",
     "",
@@ -77,7 +85,7 @@ export function buildLlmsTxt(): string {
     L.push(`### ${cat.labelEn} / ${cat.label}`, "");
     for (const raw of group) {
       const s = getLocalizedService(raw, "en");
-      L.push(`- [${s.title}](${url(`/services/${raw.slug}`)}): ${s.description}`);
+      L.push(`- [${s.title}](${url(`/services/${raw.slug}`)}): ${s.description}${pausaEn(raw.slug, I693_SERVICE_SLUGS)}`);
     }
     L.push("");
   }
@@ -97,7 +105,7 @@ export function buildLlmsTxt(): string {
   }
   L.push("", "Promotions are for a limited time; call to confirm availability and current pricing.", "");
   L.push(`## Guides (${posts.length})`, "");
-  for (const p of posts) L.push(`- [${p.title}](${url(`/blog/${p.slug}`, "en")}): updated ${p.dateModified ?? p.date}`);
+  for (const p of posts) L.push(`- [${p.title}](${url(`/blog/${p.slug}`, "en")}): updated ${p.dateModified ?? p.date}${pausaEn(p.slug, I693_POST_SLUGS)}`);
   L.push("");
   L.push(
     "## Pricing and insurance",
@@ -127,11 +135,14 @@ export function buildLlmsFullTxt(): string {
   const L: string[] = [];
   L.push(`# ${SITE_CONFIG.name} — Full service descriptions`, "");
   L.push(`Website: [${base.replace("https://", "")}](${base})`, `Address: ${ADDRESS}`, `Phone: ${CONTACT_INFO.phoneFormatted}`, `Hours: ${HOURS_EN}`, "");
-  L.push("## About / Sobre la clínica", "", ENTITY_EN, "", ENTITY_ES, "", "---", "");
+  L.push("## About / Sobre la clínica", "", ENTITY_EN, "", ENTITY_ES, "", ...AVISO_I693, "---", "");
   for (const raw of byOrder) {
     const s = getLocalizedService(raw, "es");
     const e = getLocalizedService(raw, "en");
-    L.push(`## ${s.title} / ${e.title}`, "", s.description, "", e.description, "");
+    L.push(`## ${s.title} / ${e.title}`, "");
+    if (I693_PAUSADO && I693_SERVICE_SLUGS.includes(raw.slug))
+      L.push(`${I693_AVISO.es.label}: ${I693_AVISO.es.text}`, `${I693_AVISO.en.label}: ${I693_AVISO.en.text}`, "");
+    L.push(s.description, "", e.description, "");
     if (raw.features?.length) {
       L.push("Incluye / Includes:");
       raw.features.forEach((f, i) => L.push(`- ${f}${raw.featuresEn?.[i] ? ` / ${raw.featuresEn[i]}` : ""}`));
@@ -183,7 +194,8 @@ export function buildLlmsFullTxt(): string {
   L.push(`## Guías del blog / Blog guides (${posts.length})`, "");
   for (const p of posts) {
     const pe = postsEn.find((x) => x.slug === p.slug);
-    L.push(`### ${p.title}${pe ? ` / ${pe.title}` : ""}`, "", p.description, "", ...(pe ? [pe.description, ""] : []), `Published: ${p.date} | Updated: ${p.dateModified ?? p.date}`, `Pages: [Spanish](${url(`/blog/${p.slug}`)}) | [English](${url(`/blog/${p.slug}`, "en")})`, "");
+    const pausa = I693_PAUSADO && I693_POST_SLUGS.includes(p.slug) ? [`${I693_AVISO.es.label}: ${I693_AVISO.es.text} / ${I693_AVISO.en.label}: ${I693_AVISO.en.text}`, ""] : [];
+    L.push(`### ${p.title}${pe ? ` / ${pe.title}` : ""}`, "", ...pausa, p.description, "", ...(pe ? [pe.description, ""] : []), `Published: ${p.date} | Updated: ${p.dateModified ?? p.date}`, `Pages: [Spanish](${url(`/blog/${p.slug}`)}) | [English](${url(`/blog/${p.slug}`, "en")})`, "");
   }
   L.push("---", "", `Last updated: ${lastUpdated()}`, "");
   return L.join("\n");
