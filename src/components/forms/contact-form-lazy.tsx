@@ -19,10 +19,6 @@ export function ContactFormLazy() {
   useEffect(() => {
     const el = ref.current;
     if (!el || visible) return;
-    if (!("IntersectionObserver" in window)) {
-      setVisible(true);
-      return;
-    }
     const io = new IntersectionObserver(
       (entries) => {
         if (entries.some((e) => e.isIntersecting)) {
