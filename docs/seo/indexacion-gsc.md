@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 3 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 95 — cambios del 2026-12-27 (referencia al especialista con la fórmula única)  📨 ENVIADA 27/12/2026
+## Tanda 95 — cambios del 2026-12-27 (referencia al especialista con la fórmula única)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanacorazonyvida.com/services/electrocardiograma  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanacorazonyvida.com/services/cirugias-menores  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-12-27
-- [ ] https://www.clinicahispanacorazonyvida.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-11-17 · 26 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-12-12 · 23 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/tiroides  — cambiada 2026-12-27
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/tiroides  — cambiada 2026-12-27
+- [x] https://www.clinicahispanacorazonyvida.com/services/electrocardiograma  — cambiada 2026-12-27
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/electrocardiograma  — cambiada 2026-12-27
+- [x] https://www.clinicahispanacorazonyvida.com/services/ultrasonido  — cambiada 2026-12-27
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/ultrasonido  — cambiada 2026-12-27
+- [x] https://www.clinicahispanacorazonyvida.com/services/cirugias-menores  — cambiada 2026-12-27
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/cirugias-menores  — cambiada 2026-12-27
+- [x] https://www.clinicahispanacorazonyvida.com/services/curacion-heridas  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-11-17 · 26 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-12-12 · 23 impr.
 
 ## Tanda 96
 
