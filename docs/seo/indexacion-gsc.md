@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 96  📨 ENVIADA 28/12/2026
 
+- [ ] https://www.clinicahispanacorazonyvida.com/blog/ejercicio-enero-chequeo-antes-senales-parar  — post nuevo 2026-12-28 (blog semanal)
+- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/ejercicio-enero-chequeo-antes-senales-parar  — post nuevo 2026-12-28 (blog semanal)
 - [ ] https://www.clinicahispanacorazonyvida.com  — cambiada 2026-12-28 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 9079 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-08 · 34 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-21 · 23 impr.
@@ -23,8 +25,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicahispanacorazonyvida.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-06 · 11 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-06 · 11 impr.
 - [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-12-23 · 7 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-11 · 6 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-09-11 · indexada · pedida 2026-12-06 · 5 impr.
+## Tanda 100 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)
+
+- [ ] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-12-28
+- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-alcohol-drogas  — cambiada 2026-12-28
 
 ## Tanda 97
 
