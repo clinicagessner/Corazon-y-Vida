@@ -13,22 +13,32 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 9 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 96  📨 ENVIADA 28/12/2026
+## Tanda 96  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/blog/ejercicio-enero-chequeo-antes-senales-parar  — post nuevo 2026-12-28 (blog semanal)
-- [ ] https://www.clinicahispanacorazonyvida.com/en/blog/ejercicio-enero-chequeo-antes-senales-parar  — post nuevo 2026-12-28 (blog semanal)
-- [ ] https://www.clinicahispanacorazonyvida.com  — cambiada 2026-12-28 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 9079 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-08 · 34 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-21 · 23 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-19 · 17 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-11-08 · 13 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-06 · 11 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-06 · 11 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-12-23 · 7 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/blog/ejercicio-enero-chequeo-antes-senales-parar  — post nuevo 2026-12-28 (blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com/en/blog/ejercicio-enero-chequeo-antes-senales-parar  — post nuevo 2026-12-28 (blog semanal)
+- [x] https://www.clinicahispanacorazonyvida.com  — cambiada 2026-12-28 · rastreada 2026-12-27 · indexada · pedida 2026-12-25 · 9079 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-08 · 34 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-21 · 23 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-11-19 · 17 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-11-17 · indexada · pedida 2026-11-08 · 13 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/alergias  — cambiada 2026-12-25 · rastreada 2026-12-15 · indexada · pedida 2026-12-06 · 11 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-11-18 · indexada · pedida 2026-12-06 · 11 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-07-07 · rastreada sin indexar · pedida 2026-12-23 · 7 impr.
 ## Tanda 100 — cambios del 2026-12-28 (devueltas de la tanda enviada el 28/12 para dejar sitio al post nuevo)
 
 - [ ] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-12-28
 - [ ] https://www.clinicahispanacorazonyvida.com/services/examen-alcohol-drogas  — cambiada 2026-12-28
+
+## Tanda 101 — cambios del 2026-12-29 (devueltas por error de GSC el 28/12)
+
+- [ ] https://www.clinicahispanacorazonyvida.com/services/alergias  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacorazonyvida.com/services/anticonceptivos  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-fisico-escolar  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacorazonyvida.com/services/suturas-heridas  — cambiada 2026-12-29
+- [ ] https://www.clinicahispanacorazonyvida.com/services/unas-encarnadas  — cambiada 2026-12-29
 
 ## Tanda 97
 
