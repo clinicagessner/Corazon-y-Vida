@@ -22,7 +22,7 @@ export async function sendContactEmail(data: ContactFormData) {
   try {
     // Dominio raíz (sin www) para que coincida con el dominio verificado en Resend.
     const senderDomain = new URL(SITE_CONFIG.baseUrl).hostname.replace(/^www\./, "");
-    await resend.emails.send({
+    const { error } = await resend.emails.send({
       from: `Formulario Web <noreply@${senderDomain}>`,
       to: [CONTACT_INFO.email],
       replyTo: email || undefined,
@@ -97,6 +97,13 @@ export async function sendContactEmail(data: ContactFormData) {
         </html>
       `,
     });
+
+    // Resend no lanza excepción al rechazar un envío: lo devuelve en `error`.
+    // Se registran solo nombre y mensaje del error, sin datos de la persona.
+    if (error) {
+      console.error("Resend rechazó el envío:", error.name, error.message);
+      return { success: false, error: "Error al enviar el correo" };
+    }
 
     return { success: true };
   } catch (error) {
