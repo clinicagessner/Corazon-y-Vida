@@ -27,7 +27,8 @@ import { trackEvent } from "@/components/tracking/conversion-events";
 
 export function ContactForm() {
   const t = useTranslations("contact.form");
-  const locale = useLocale();
+  // Solo cambia lo que se lee (opciones y avisos): el dato enviado es el mismo.
+  const isEn = useLocale() === "en";
   const [status, setStatus] = useState<"idle" | "loading" | "success" | "error">("idle");
 
   const {
@@ -38,7 +39,7 @@ export function ContactForm() {
     reset,
     formState: { errors },
   } = useForm<ContactFormData>({
-    resolver: zodResolver(locale === "en" ? contactFormSchemaEn : contactFormSchema),
+    resolver: zodResolver(isEn ? contactFormSchemaEn : contactFormSchema),
     defaultValues: {
       nombre: "",
       telefono: "",
@@ -155,7 +156,7 @@ export function ContactForm() {
               <SelectContent>
                 {serviceOptions.map((option) => (
                   <SelectItem key={option.value} value={option.value}>
-                    {option.label}
+                    {isEn ? option.labelEn : option.label}
                   </SelectItem>
                 ))}
               </SelectContent>
