@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 11 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 104 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026
+## Tanda 104 — cambios del 2026-12-31 (devueltas por error de GSC el 30/12)  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-alcohol-drogas  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-fisico-escolar  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacorazonyvida.com/services/ginecologia  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacorazonyvida.com/services/suturas-heridas  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacorazonyvida.com/services/unas-encarnadas  — cambiada 2026-12-31
-- [ ] https://www.clinicahispanacorazonyvida.com  — cambiada 2026-12-30 · rastreada 2026-12-27 · indexada · pedida 2026-12-28 · 9079 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-alcohol-drogas  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-fisico-escolar  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacorazonyvida.com/services/examen-heces  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacorazonyvida.com/services/ginecologia  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacorazonyvida.com/services/prueba-tuberculosis  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacorazonyvida.com/services/salud-hombre  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacorazonyvida.com/services/suturas-heridas  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacorazonyvida.com/services/unas-encarnadas  — cambiada 2026-12-31
+- [x] https://www.clinicahispanacorazonyvida.com  — cambiada 2026-12-30 · rastreada 2026-12-27 · indexada · pedida 2026-12-28 · 9079 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/services/examenes-sangre  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
 
 ## Tanda 105
 
