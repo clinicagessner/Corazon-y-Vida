@@ -13,18 +13,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 13 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 105  📨 ENVIADA 01/01/2027
+## Tanda 105  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
 
-- [ ] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-30 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 2734 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-12-03 · 45 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-12-14 · 13 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-12-25 · desconocida · pedida 2026-12-17 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 0 impr.
-- [ ] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en  — cambiada 2026-12-30 · rastreada 2026-12-25 · indexada · pedida 2026-12-25 · 2734 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-11-01 · indexada · pedida 2026-12-03 · 45 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-08-06 · rastreada sin indexar · pedida 2026-12-14 · 13 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/alergias  — cambiada 2026-12-25 · desconocida · pedida 2026-12-17 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/anticonceptivos  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/curacion-heridas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · desconocida · pedida 2026-12-23 · 0 impr.
+- [x] https://www.clinicahispanacorazonyvida.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-12-23 · 0 impr.
 
 ## Tanda 106
 
