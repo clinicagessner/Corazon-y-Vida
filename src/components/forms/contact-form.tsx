@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useTranslations, useLocale } from "next-intl";
@@ -49,6 +49,14 @@ export function ContactForm() {
     },
   });
 
+  // El aviso se retira a los 5 s. Un único temporizador, que se cancela al
+  // empezar otro envío o al desmontar: así no borra un aviso posterior.
+  useEffect(() => {
+    if (status !== "success" && status !== "error") return;
+    const id = setTimeout(() => setStatus("idle"), 5000);
+    return () => clearTimeout(id);
+  }, [status]);
+
   const onSubmit = async (data: ContactFormData) => {
     setStatus("loading");
     try {
@@ -57,14 +65,11 @@ export function ContactForm() {
         trackEvent("formulario", { form_name: "contacto" });
         setStatus("success");
         reset();
-        setTimeout(() => setStatus("idle"), 5000);
       } else {
         setStatus("error");
-        setTimeout(() => setStatus("idle"), 5000);
       }
     } catch {
       setStatus("error");
-      setTimeout(() => setStatus("idle"), 5000);
     }
   };
 
